@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "DawnMedale33f",
+      "args": {
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
